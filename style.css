@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    background-color: rgb(247, 231, 231);
+}
+.profile{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+    width: 350px;
+    height: 500px;
+    border: 0px solid black;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+    background-color:rgb(255, 255, 255);
+    z-index: 1;
+    position: relative;
+    left: -131px;
+    
+}
+
+.shadow:hover{
+transform: rotate(-15deg);
+}
+
+.shadow{
+    width: 350px;
+    height: 500px;
+    border: 0px solid black;
+    border-radius: 8px;
+    background-color: tomato;
+    position: relative;
+  top: -29px;
+    left: 186px;
+    transition: transform 3s ease;
+    box-shadow: 0px 1px 3px rgb(255, 0, 0), inset 0px 0px 5px lightblue;
+}
+
+.dp{
+    border-radius: 50%;
+    width:150px;
+    height: 150px;
+    object-fit: cover;
+}
+.name{
+    color: rgb(255, 0, 0);
+    font-size: 2rem;
+}
+.socialIcons{
+    display: flex;
+    width: 50%;
+    justify-content: space-between;
+    font-size: 2rem;
+}
+.fa-facebook{
+    color: rgb(1, 101, 225);
+}
+.fa-instagram{
+color: rgb(249, 127, 43);
+}
+.fa-github{
+    color: black;
+}
+.fa-facebook:hover{
+    color:  rgb(0, 115, 255);
+    font-size: 2.1rem;
+    transition: all .8 ease;
+}
+.fa-instagram:hover{
+    color:rgb(255, 102, 0) ;
+    font-size: 2.1rem;
+     transition: all .8 ease;
+}
+.fa-github:hover{
+color: rgba(24, 1, 1, 0.795);
+font-size: 2.1rem;
+ transition: all .8 ease;
+}
+.descriptionList{
+    list-style: none;
+}
+
+.descriptionItem{
+    font-size: 1.1rem;
+}
+
+.descriptionItem>a{
+    text-decoration: none;
+    
+    
+}
+
+.descriptionHead{
+    font-weight: bold;
+    margin-right: 8px;
+    color: tomato;
+}
+
+.descriptionHeadInfo{
+    color: rgb(252, 135, 114);
+}
